@@ -1,0 +1,84 @@
+*{
+    margin:0% ;
+    padding: 0%;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+}nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    width: 80%;
+    
+}nav ul li{
+    display: inline-block;
+    padding: 50px 32px;
+}nav ul li a{
+    text-decoration: none;
+    list-style: none;
+    color: wheat;
+    font-weight: bold;
+    transition: 0.5s;
+
+}nav ul li a:hover{
+    color: red;
+}.logo{
+    color: wheat;
+    font-size: 45px;
+}span{
+    color: brown;
+    font-size: 60px;
+}.btndeco{
+    background-color: brown;
+    color: wheat;
+    text-decoration: none;
+    padding: 7px 25px;
+    border-radius: 30px;
+    transition: 0.5s;
+    
+}.btndeco :hover{
+    transform: scale(1.1);
+
+}.content{
+    margin-left: 8%;
+    margin-top: 12%;
+}
+.text{
+    width: 100%;
+    line-height: 64px;
+    color:wheat;
+ 
+}h4{
+    font-size: 23px;
+    color: wheat;
+    letter-spacing: 2px;
+    margin-inline-start: auto;
+}h1{
+    font-size: 75px;
+    letter-spacing: 1px;
+    color: wheat;
+
+}h3{
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: blue;
+}
+.cv{
+    text-decoration: none;
+    color: wheat;
+    background-color: red;
+    border-radius: 30PX;
+    transition: 0.5s;
+    box-shadow: 0PX 0px 5px black;
+
+}
+.cv:hover{
+    background-color: transparent;
+    outline: none;
+    border: red;
+}
+
+    
